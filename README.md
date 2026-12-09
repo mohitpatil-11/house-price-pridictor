@@ -19,9 +19,9 @@ A machine learning web app that estimates a house's sale price from its size, ro
 Python, pandas, NumPy, scikit-learn, Streamlit
 
 ## Run it locally
-pip install -r requirements.txt
-python train_model.py   # optional: retrain and regenerate model.pkl
-streamlit run app.py
+python train_model.py
+
+python -m streamlit run app.py
 
 ## Limitations
 The model learned from Iowa houses, so its estimates won't be accurate for other cities. It uses only 5 features, so it's a learning project and not a valuation tool.
